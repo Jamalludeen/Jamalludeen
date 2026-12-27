@@ -1,20 +1,19 @@
 
 
-\<p align="center">
-&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=170&section=header&text=Jamalludeen%20Karimi&fontSize=40&fontColor=ffffff&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&color=0:0f2027,50:203a43,100:2c5364\&height=170\&section=header\&text=Jamalludeen%20Karimi\&fontSize=40\&fontColor=ffffff\&animation=fadeIn)"/>
-\</p>
+<p align="center">
+&#x20; <img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=170&section=header&text=Jamalludeen%20Karimi&fontSize=40&fontColor=ffffff&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&color=0:0f2027,50:203a43,100:2c5364\&height=170\&section=header\&text=Jamalludeen%20Karimi\&fontSize=40\&fontColor=ffffff\&animation=fadeIn)"/>
+</p>
 
-\<h3 align="center">Backend Engineer | Distributed Systems Engineer\</h3>
+<h3 align="center">Backend Engineer | Distributed Systems Engineer\</h3>
 
-\<p align="center">
+<p align="center">
 &#x20; \<a href="[https://www.linkedin.com/in/jamalludeen-karimi-5927b626b](https://www.linkedin.com/in/jamalludeen-karimi-5927b626b)">
 &#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin)"/>
 &#x20; \</a>
 &#x20; \<a href="mailto\:jamalghazniwal\@gmail.com">
 &#x20;   \<img src="[https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail](https://img.shields.io/badge/Email-000000?style=for-the-badge\&logo=gmail)"/>
 &#x20; \</a>
-&#x20; \<img src="[https://komarev.com/ghpvc/?username=jamalludeen&label=Profile%20Views&color=0e75b6&style=for-the-badge](https://komarev.com/ghpvc/?username=jamalludeen\&label=Profile%20Views\&color=0e75b6\&style=for-the-badge)"/>
-\</p>
+&#x20; \<img src="[https://komarev.com/ghpvc/?username=jamalludeen&label=Profile%20Views&color=0e75b6&style=for-the-badge](https://komarev.com/ghpvc/?username=jamalludeen\&label=Profile%20Views\&color=0e75b6\&style=for-the-badge)"/></p>
 
 ---
 
