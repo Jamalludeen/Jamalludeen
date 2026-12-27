@@ -18,13 +18,13 @@
 
 ### About
 
-Software Engineer specializing in **Backend Engineering and Distributed Systems**, with a background in software engineering and full-stack development.
+Software Engineer specializing in **Backend Engineering and Distributed Systems**, with a background in software engineering.
 
 I'm interested in designing and building reliable, scalable, and high-performance backend systems, with a particular focus on system architecture, data-intensive applications, and distributed computing.
 
 My engineering interests include database internals, transaction processing, concurrency, distributed communication, fault tolerance, and consistency. I enjoy understanding how systems work beneath their abstractions and solving the engineering challenges that emerge at scale.
 
-My long-term goal is to develop deep expertise in distributed systems engineering and build robust infrastructure capable of powering complex, large-scale applications.
+My long-term goal is to develop deep expertise in data-intensive distributed systems and build robust infrastructure capable of powering complex, large-scale applications.
 
 ---
 
